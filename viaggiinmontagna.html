@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="intromontagna">
+        <header class="intromontagna-header">
+    <a href="index.html" class="logointromare">Viaggio<br>italiano</a>
+    <button class="menuintromontagna-toggle" aria-label="Apri menu">
+  ☰
+</button>
+    <nav class="intromontagna-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="viaggiinitalia.html">Viaggi in Italia</a></li>
+        <li><a href="viaggialmare.html">Viaggi al mare</a></li>
+        <li><a href="viaggiincittà.html">Viaggi in città</a></li>
+        <li><a href="viaggiinmontagna.html">Viaggi in montagna</a></li>
+      </ul>
+    </nav>
+
+     
+    <div class="herointromontagna"></div>
+
+   
+  </header>
+
+ <main>
+
+      
+  <div class="white-barintromontagna">
+    <h1 class="white-bar-titleintromontagna">Viaggi in montagna</h1>
+  </div>
+
+
+  
+<nav aria-label="breadcrumb">
+  <p>
+    <a href="index.html">Home</a> &gt; <strong>Viaggi in Montagna</strong>
+  </p>
+</nav>
+
+
+  <section class="main-sectionmontagna">
+  <p class="main-titlemontagna">Viaggiare in montagna significa immergersi nella natura più autentica, tra panorami mozzafiato, sentieri silenziosi, borghi caratteristici e tradizioni radicate. È un’esperienza che rigenera il corpo e lo spirito, dove ogni vetta racconta una storia e ogni cammino diventa scoperta. Dalle escursioni tra boschi e laghi cristallini al calore dell’accoglienza alpina, la montagna offre un equilibrio perfetto tra bellezza, tranquillità e vita all’aria aperta.</p>
+
+  <div class="card-bianca">
+    <img src="Immagini/courmayeurhd.jpeg" alt="courmayeur">
+    <div class="card-content">
+      <h3>Courmayeur</h3>
+      <p>Ai piedi del Monte Bianco e situata in Valle d'Aosta, offre una vista spettacolare, escursioni indimenticabili e un'atmosfera esclusiva...</p>
+     <div class="scopri1mont"> <a href="courmayeur.html" class="scopri-btn">Scopri</a>  </div> 
+
+    </div>
+  </div>
+
+  <div class="card-bianca">
+    <img src="Immagini/cortina.jpg" alt="cortina">
+    <div class="card-content">
+      <h3>Cortina D'Ampezzo</h3>
+      <p>La regina delle Dolomiti, situata in Veneto, ti accoglie con paesaggi mozzafiato, piste da sci perfette e un'atmosfera chic...</p>
+      <div class="scopri2mont"><a href="cortinadampezzo.html" class="scopri-btn">Scopri</a></div>
+    </div>
+  </div>
+
+  <div class="card-bianca">
+    <img src="Immagini/canzeiieie.jpg" alt="canazei">
+    <div class="card-content">
+      <h3>Canazei</h3>
+      <p>Nel cuore delle Dolomiti in Trentino-Alto Adige, è la meta ideale per chi cerca avventura, sport e panorami incredibili....</p>
+      <div class="scopri3mont"><a href="canazei.html" class="scopri-btn">Scopri</a></div>
+    </div>
+  </div>
+</section>
+  
+ </main>
+
+
+ 
+    <footer class="footer">
+  <div class="footer-left">
+    <span class="footer-text">seguici sui nostri social</span>
+    <div class="social-icons">
+      <img src="Immagini/facebook.png" alt="Facebook">
+      <img src="Immagini/insta.png" alt="Instagram">
+      <img src="Immagini/youtube.png" alt="YouTube">
+    </div>
+  </div>
+  
+  <div class="footer-divider"></div>
+  
+  <div class="footer-right">
+    <a href="chisiamo.html" class="footer-link">Chi siamo</a>
+  </div>
+</footer>
+</body>
+<script>
+  const toggleButton = document.querySelector('.menuintromontagna-toggle');
+  const nav = document.querySelector('.intromontagna-nav');
+
+  toggleButton.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+</script>
+</html>

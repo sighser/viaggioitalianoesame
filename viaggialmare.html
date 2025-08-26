@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="css/style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="intromare">
+        <header class="intromare-header">
+    <a href="index.html" class="logointromare">Viaggio<br>italiano</a>
+    <button class="menuintromare-toggle" aria-label="Apri menu">
+  ☰
+</button>
+    <nav class="intromare-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="viaggiinitalia.html">Viaggi in Italia</a></li>
+        <li><a href="viaggialmare.html">Viaggi al mare</a></li>
+        <li><a href="viaggiincittà.html">Viaggi in città</a></li>
+        <li><a href="viaggiinmontagna.html">Viaggi in montagna</a></li>
+      </ul>
+    </nav>
+       
+     
+    <div class="herointromare"></div>
+
+   
+  </header>
+
+ <main>
+
+      
+  <div class="white-barintromare">
+    <h1 class="white-bar-titleintromare">Viaggi al mare</h1>
+  </div>
+
+
+
+<nav aria-label="breadcrumb">
+  <p>
+    <a href="index.html">Home</a> &gt; <strong>Viaggi al Mare</strong>
+  </p>
+</nav>
+
+
+
+
+
+
+
+  <section class="main-sectionmare">
+  <p class="main-titlemare">Viaggiare al mare in Italia significa immergersi in paesaggi mozzafiato, tra spiagge dorate, acque cristalline e atmosfere autentiche. È un’esperienza che unisce relax e avventura, dove la natura si fa protagonista e ogni momento regala emozioni diverse. Dal tramonto sulla riva alle passeggiate tra borghi caratteristici, il mare italiano è una meta perfetta per chi cerca bellezza, tranquillità e cultura.</p>
+
+  <div class="card-bianca">
+    <img src="Immagini/costaaaaaaaaa.jpg" alt="Costa Smeralda">
+    <div class="card-content">
+      <h3>Costa Smeralda</h3>
+      <p>Un angolo esclusivo nel nord-est della Sardegna, la Costa Smeralda ti accoglie con le sue calette incantevoli e acque cristalline. Scopri di più su questa perla del Mediterraneo...</p>
+     <div class="scopri1mare"> <a href="costasmeralda.html" class="scopri-btn">Scopri</a>  </div> 
+
+    </div>
+  </div>
+
+  <div class="card-bianca">
+    <img src="Immagini/Golfo_di_Macari.jpg" alt="Golfo di Macari">
+    <div class="card-content">
+      <h3>Golfo di Macari</h3>
+      <p>Incastonato tra le meraviglie della Sicilia, regala tramonti spettacolari, acque cristalline e una natura incontaminata tutta da scoprire...</p>
+      <div class="scopri2mare"><a href="golfodimacari.html" class="scopri-btn">Scopri</a></div>
+    </div>
+  </div>
+
+  <div class="card-bianca">
+    <img src="Immagini/costadeglideiintro.png" alt="Costa degli Dei">
+    <div class="card-content">
+      <h3>Costa degli Dei</h3>
+      <p>Perla della Calabria, offre spiagge incantevoli, scogliere suggestive e un mare dai colori straordinari...</p>
+      <div class="scopri3mare"><a href="costadeglidei.html" class="scopri-btn">Scopri</a></div>
+    </div>
+  </div>
+</section>
+  
+ </main>
+
+
+ 
+    <footer class="footer">
+  <div class="footer-left">
+    <span class="footer-text">seguici sui nostri social</span>
+    <div class="social-icons">
+      <img src="Immagini/facebook.png" alt="Facebook">
+      <img src="Immagini/insta.png" alt="Instagram">
+      <img src="Immagini/youtube.png" alt="YouTube">
+    </div>
+  </div>
+  
+  <div class="footer-divider"></div>
+  
+  <div class="footer-right">
+    <a href="chisiamo.html" class="footer-link">Chi siamo</a>
+  </div>
+</footer>
+</body>
+<script>
+  const toggleButton = document.querySelector('.menuintromare-toggle');
+  const nav = document.querySelector('.intromare-nav');
+
+  toggleButton.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+</script>
+</html>

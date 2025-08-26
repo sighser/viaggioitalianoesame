@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="introcittà">
+        <header class="introcittà-header">
+    <a href="index.html" class="logointrocittà">Viaggio<br>italiano</a>
+    <button class="menuintrocittà-toggle" aria-label="Apri menu">
+  ☰
+</button>
+    <nav class="introcittà-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="viaggiinitalia.html">Viaggi in Italia</a></li>
+        <li><a href="viaggialmare.html">Viaggi al mare</a></li>
+        <li><a href="viaggiincittà.html">Viaggi in città</a></li>
+        <li><a href="viaggiinmontagna.html">Viaggi in montagna</a></li>
+      </ul>
+    </nav>
+
+     
+    <div class="herointrocittà"></div>
+
+   
+  </header>
+
+ <main>
+
+      
+  <div class="white-barintrocittà">
+    <h1 class="white-bar-titleintrocittà">Viaggi in città</h1>
+  </div>
+
+<nav aria-label="breadcrumb">
+  <p>
+    <a href="index.html">Home</a> &gt; <strong>Viaggi in Città</strong>
+  </p>
+</nav>
+
+
+  <section class="main-sectioncittà">
+  <p class="main-titlecittà">Viaggiare nelle città italiane significa scoprire un patrimonio culturale unico, tra piazze storiche, musei affascinanti, architetture iconiche e tradizioni vive. É un’esperienza che unisce arte, storia e lifestyle, dove ogni angolo racconta una storia e ogni incontro arricchisce. Dalle luci dei centri storici alle passeggiate nei quartieri più autentici, le città italiane offrono un mix perfetto di bellezza, vitalità e cultura.</p>
+
+  <div class="card-bianca">
+    <img src="Immagini/firenzeprova.jpg" alt="Firenze">
+    <div class="card-content">
+      <h3>Firenze</h3>
+      <p>Culla del Rinascimento e capoluogo della Toscana, lasciati incantare dall’arte senza tempo e panorami che sembrano dipinti....</p>
+     <div class="scopri1"> <a href="firenze.html" class="scopri-btn">Scopri</a>  </div> 
+
+    </div>
+  </div>
+
+  <div class="card-bianca">
+    <img src="Immagini/veneziaintro.png" alt="Venezia">
+    <div class="card-content">
+      <h3>Venezia</h3>
+      <p>Città da sogno che galleggia tra i suoi canali e capoluogo del Veneto, offre un’atmosfera unica tra arte, storia e architettura...</p>
+      <div class="scopri2"><a href="venezia.html" class="scopri-btn">Scopri</a></div>
+    </div>
+  </div>
+
+  <div class="card-bianca">
+    <img src="Immagini/romaintro.png" alt="Roma">
+    <div class="card-content">
+      <h3>Roma</h3>
+      <p>Città eterna, nonchè capitale d’Itali e capoluogo del Lazio, ti avvolge con la sua storia millenaria, monumenti iconici e una cultura che incanta ogni angolo</p>
+      <div class="scopri3"><a href="roma.html" class="scopri-btn">Scopri</a></div>
+    </div>
+  </div>
+</section>
+  
+ </main>
+
+
+ 
+    <footer class="footer">
+  <div class="footer-left">
+    <span class="footer-text">seguici sui nostri social</span>
+    <div class="social-icons">
+      <img src="Immagini/facebook.png" alt="Facebook">
+      <img src="Immagini/insta.png" alt="Instagram">
+      <img src="Immagini/youtube.png" alt="YouTube">
+    </div>
+  </div>
+  
+  <div class="footer-divider"></div>
+  
+  <div class="footer-right">
+    <a href="chisiamo.html" class="footer-link">Chi siamo</a>
+  </div>
+</footer>
+</body>
+<script>
+  const toggleButton = document.querySelector('.menuintrocittà-toggle');
+  const nav = document.querySelector('.introcittà-nav');
+
+  toggleButton.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+</script>
+</html>

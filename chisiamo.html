@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="css/style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="chisiamo">
+        <header class="chisiamo-header">
+    <a href="index.html" class="logochisiamo">Viaggio<br>italiano</a>
+    <button class="menuchisiamo-toggle" aria-label="Apri menu">
+  ☰
+</button>
+    <nav class="chisiamo-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="viaggiinitalia.html">Viaggi in Italia</a></li>
+        <li><a href="viaggialmare.html">Viaggi al mare</a></li>
+        <li><a href="viaggiincittà.html">Viaggi in città</a></li>
+        <li><a href="viaggiinmontagna.html">Viaggi in montagna</a></li>
+      </ul>
+    </nav>
+
+     
+    <div class="herochisiamo"></div>
+
+   
+  </header>
+
+ <main>
+
+      
+  <div class="white-barchisiamo">
+    <h1 class="white-bar-titlechisiamo">Chi siamo</h1>
+  </div>
+
+<nav aria-label="breadcrumb">
+  <p>
+    <a href="index.html">Home</a> &gt; <strong>Chi Siamo</strong>
+  </p>
+</nav>
+<section class="chi-siamo-container">
+  <div class="chi-siamo-box">
+    <p class="p1">
+      Benvenuti su <strong>Viaggio Italiano</strong>, un progetto nato dall’incontro tra il design e la passione per il viaggio.<br>
+      Siamo un piccolo team di creativi e viaggiatori curiosi, uniti dal desiderio di raccontare la bellezza del nostro Paese in modo autentico, accessibile e visivamente curato.
+    </p>
+
+    <p class="p4">
+      Amiamo scoprire angoli nascosti, ascoltare storie locali e trasformarle in guide, consigli e ispirazioni per chi cerca un’Italia vera, viva e a misura d’uomo. Il nostro obiettivo è promuovere un turismo consapevole, fatto di esperienze uniche, lente e sostenibili, lontane dai percorsi più battuti.
+    </p>
+
+    <hr>
+
+    <div class="lista">
+      <p class="p2">Su Italia da vivere troverete:</p>
+      <ul>
+        <li>Itinerari e spunti per ogni tipo di viaggiatore</li>
+        <li>Borghi, città, montagne e spiagge selezionati con cura</li>
+        <li>Racconti, curiosità e immagini autentiche</li>
+        <li>Guide pratiche, pensate per chi ama esplorare</li>
+        <li>Destinazioni note e mete tutte da scoprire</li>
+      </ul>
+    </div>
+
+    <hr>
+
+    <p  class="p3">
+      Perché ogni viaggio ha una storia da raccontare, e ogni luogo in Italia merita di essere vissuto davvero.
+    </p>
+  </div>
+
+  <p class="team-credit">
+    Dal nostro team: <strong>Serena Scrofani, Cristina Marletta</strong>
+  </p>
+</section>
+
+  
+ </main>
+
+
+ 
+    <footer class="footer">
+  <div class="footer-left">
+    <span class="footer-text">seguici sui nostri social</span>
+    <div class="social-icons">
+      <img src="Immagini/facebook.png" alt="Facebook">
+      <img src="Immagini/insta.png" alt="Instagram">
+      <img src="Immagini/youtube.png" alt="YouTube">
+    </div>
+  </div>
+  
+  <div class="footer-divider"></div>
+  
+  <div class="footer-right">
+    <a href="/chisiamo.html" class="footer-link">Chi siamo</a>
+  </div>
+</footer>
+</body>
+<script>
+  const toggleButton = document.querySelector('.menuchisiamo-toggle');
+  const nav = document.querySelector('.chisiamo-nav');
+
+  toggleButton.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+</script>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap" rel="stylesheet">
+
+</head>
+
+
+<body class="italy">
+     <header class="italy-header">
+    <a href="index.html" class="logoitaly">Viaggio<br>italiano</a>
+    <button class="menuitaly-toggle" aria-label="Apri menu">
+  ☰
+</button>
+    <nav class="italy-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="viaggiinitalia.html">Viaggi in Italia</a></li>
+        <li><a href="viaggialmare.html">Viaggi al mare</a></li>
+        <li><a href="viaggiincittà.html">Viaggi in città</a></li>
+        <li><a href="viaggiinmontagna.html">Viaggi in montagna</a></li>
+      </ul>
+    </nav>
+
+     
+    <div class="heroitaly"></div>
+
+   
+  </header>
+  
+ <main class="italy">
+
+  
+  <div class="white-baritaly">
+    <h1 class="white-bar-title">Viaggi in Italia</h1>
+  </div>
+
+  
+<nav aria-label="breadcrumb">
+  <p>
+    <a href="index.html">Home</a> &gt; <strong>Viaggi in Italia</strong>
+  </p>
+</nav>
+
+
+
+  <section class="italy-content">
+    <div class="content-text">
+      <h2>Un Mosaico di Esperienze:<br>dal Mare, alla Montagna, alla Città</h2>
+      <p class="1">L'Italia è un viaggio senza fine, capace di offrirti una varietà di esperienze uniche, tutte racchiuse in un solo paese. Se sogni di svegliarti con il suono delle onde che si infrangono sulla riva, di esplorare sentieri di montagna immersi nel silenzio della natura, o di perderti nelle strade di città ricche di storia e cultura, l'Italia è la destinazione perfetta.
+      </p>
+      <p class="2">
+        Dalla splendida Costa degli Dei alle acque limpide di Sardegna e Sicilia, il mare italiano offre relax e natura. Le Alpi e le Dolomiti invitano all’avventura, tra escursioni e panorami mozzafiato. E poi le città: Roma, Firenze, Venezia, veri tesori d’arte, storia e tradizione. L’Italia è un viaggio continuo tra bellezza, cultura e paesaggi che restano nel cuore.
+      </p>
+      <p class="3">
+        Qualunque sia la tua idea di viaggio, qui troverai spunti, ispirazioni e itinerari per scoprire l’Italia da nuove prospettive. Lasciati guidare dai tuoi interessi, dalle stagioni o semplicemente dalla voglia di esplorare: questo spazio è pensato per aiutarti a scegliere, sognare e partire. Perché viaggiare in Italia non significa solo spostarsi, ma vivere ogni volta un’esperienza diversa, autentica e indimenticabile.
+      </p>
+    </div>
+    <div class="content-image">
+      <img src="Immagini/italia bianca 1.png" alt="Mappa Italia">
+    </div>
+  </section>
+
+</main>
+
+
+
+
+<footer class="footer">
+  <div class="footer-left">
+    <span class="footer-text">seguici sui nostri social</span>
+    <div class="social-icons">
+      <img src="Immagini/facebook.png" alt="Facebook">
+      <img src="Immagini/insta.png" alt="Instagram">
+      <img src="Immagini/youtube.png" alt="YouTube">
+    </div>
+  </div>
+  
+  <div class="footer-divider"></div>
+  
+  <div class="footer-right">
+    <a href="chisiamo.html" class="footer-link">Chi siamo</a>
+  </div>
+</footer>
+</body>
+<script>
+  const toggleButton = document.querySelector('.menuitaly-toggle');
+  const nav = document.querySelector('.italy-nav');
+
+  toggleButton.addEventListener('click', () => {
+    nav.classList.toggle('open');
+  });
+</script>
+
+</html>
